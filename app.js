@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
 
 // Route de sante
 app.get('/health', (req, res) => {
-    res.status(200).send('KO');
+    res.status(200).send('OK');
 });
 
 module.exports = app;
@@ -19,4 +19,5 @@ if (require.main === module) {
         console.log(`Server running on port ${PORT}`);
     });
 }
+
 
